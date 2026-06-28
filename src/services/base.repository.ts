@@ -1,0 +1,6 @@
+getAll()
+getById()
+create()
+update()
+delete()
+exists()
